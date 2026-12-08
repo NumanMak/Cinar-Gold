@@ -1,32 +1,32 @@
 {
  "source": "Özsafir Gold",
  "sourceUrl": "https://ozsafirgold.com/tr",
- "fetchedAt": "2026-12-07T10:29:22+00:00",
- "updatedAt": "12:51",
+ "fetchedAt": "2026-12-08T00:00:02+00:00",
+ "updatedAt": "02:16",
  "items": {
   "gram22": {
-   "buy": 5650,
-   "sell": 5975
+   "buy": 5600,
+   "sell": 5900
   },
   "quarter": {
-   "buy": 9850,
-   "sell": 10450
+   "buy": 9750,
+   "sell": 10300
   },
   "half": {
-   "buy": 19700,
-   "sell": 20900
+   "buy": 19500,
+   "sell": 20600
   },
   "full": {
-   "buy": 39400,
-   "sell": 41800
+   "buy": 39000,
+   "sell": 41200
   },
   "ata": {
-   "buy": 40600,
-   "sell": 43000
+   "buy": 40200,
+   "sell": 42400
   },
   "resat": {
-   "buy": 40600,
-   "sell": 43000
+   "buy": 40200,
+   "sell": 42400
   }
  }
 }
